@@ -1,5 +1,22 @@
 [
   {
+    "id": "version-1797075698539-3006",
+    "commentId": "1784193256114-6951",
+    "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT2tOVFNreHJaM0JmU1VKTlRFbE5OM2RWZDFab1lrRRAB",
+    "author": "美食評鑑家",
+    "content": "我不小心打翻飲料店員很耐心的幫我清理完還說要在重做一份給我感覺很好",
+    "rating": 5,
+    "date": "2026-04-28",
+    "editedText": "",
+    "branch": "FRIDAYS",
+    "brand": "TGIF",
+    "store": "台茂",
+    "group": "TGIF",
+    "savedAt": "2026-12-12T11:41:38.525Z",
+    "replacedAt": "2026-12-12T11:41:38.525Z",
+    "reason": "content_or_rating_changed"
+  },
+  {
     "id": "version-1797054118478-900",
     "commentId": "1797050526059-900",
     "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT2psemVFeGhaRGgxZUVwSlozbFphVkJXZEdkdlZFRRAB",
