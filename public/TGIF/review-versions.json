@@ -1,5 +1,22 @@
 [
   {
+    "id": "version-1797223238997-3000",
+    "commentId": "1797075698539-3008",
+    "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT2tkWVJHWlNhVTl1VlZaSE5EWTJaRWRIUzI1VlNGRRAB",
+    "author": "李秦皇",
+    "content": "薯條跟餐點份量很夠",
+    "rating": 5,
+    "date": "2026-12-12",
+    "editedText": "",
+    "branch": "FRIDAYS",
+    "brand": "TGIF",
+    "store": "台茂",
+    "group": "TGIF",
+    "savedAt": "2026-12-14T04:40:38.986Z",
+    "replacedAt": "2026-12-14T04:40:38.986Z",
+    "reason": "content_or_rating_changed"
+  },
+  {
     "id": "version-1797129696153-1800",
     "commentId": "1797057682675-1800",
     "reviewId": "Ci9DQUlRQUNvZENodHljRjlvT25KSmJrOXllbEJ2V25CM1dWbHdURjlpYVhweVVHYxAB",
