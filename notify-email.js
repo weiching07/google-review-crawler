@@ -148,6 +148,10 @@ function getStoreManagerEmail(
   storeCode,
   brand
 ) {
+  if (group === 'new-brand' && storeCode === '1601') {
+    return '1601.GM@casualrestaurants.com';
+  }
+
   if (!storeCode) {
     return '';
   }
@@ -202,6 +206,10 @@ function getStoreAccountEmail(
   storeCode,
   brand
 ) {
+  if (group === 'new-brand' && storeCode === '1601') {
+    return '1601.STORE@casualrestaurants.com';
+  }
+
   if (!storeCode) {
     return '';
   }
